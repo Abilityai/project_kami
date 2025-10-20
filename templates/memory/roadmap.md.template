@@ -1,0 +1,83 @@
+# {{PROJECT_NAME}} Roadmap
+
+## Current Priority Queue
+
+### Phase 1: Foundation
+- [ ] 🔄 **Database Setup**
+  - Create initial schema
+  - Set up migrations
+  - Configure connection pooling
+  
+- [ ] 🔄 **Authentication System**
+  - Implement user registration
+  - Set up login/logout
+  - Add session management
+  
+- [ ] 🔄 **Basic API Structure**
+  - Set up routing
+  - Create error handling
+  - Add request validation
+
+### Phase 2: Core Features
+- [ ] ⏳ **[Feature 1]**
+  - Sub-task 1
+  - Sub-task 2
+  
+- [ ] ⏳ **[Feature 2]**
+  - Sub-task 1
+  - Sub-task 2
+
+### Phase 3: Enhancements
+- [ ] ⏳ **Performance Optimization**
+- [ ] ⏳ **Advanced Security**
+- [ ] ⏳ **Monitoring & Analytics**
+
+## Completed Items
+
+### Initial Setup
+- [x] ✅ 2024-01-01 00:00:00 - Project initialization
+- [x] ✅ 2024-01-01 00:00:00 - Development environment setup
+
+## Backlog
+
+### Nice to Have
+- [ ] Feature X
+- [ ] Enhancement Y
+- [ ] Integration Z
+
+### Technical Debt
+- [ ] Refactor component A
+- [ ] Update dependency B
+- [ ] Improve test coverage for C
+
+## Release Planning
+
+### v1.0.0 - MVP Release
+- Target Date: {{MVP_TARGET_DATE}}
+- Key Features:
+  - Core functionality
+  - Basic UI
+  - Essential integrations
+
+### v1.1.0 - Enhancement Release
+- Target Date: {{V1_1_TARGET_DATE}}
+- Key Features:
+  - Performance improvements
+  - Additional features
+  - UI/UX refinements
+
+---
+
+## Working Rules
+
+- **Work topmost incomplete items** in Current Priority Queue
+- **On completion:** 
+  1. Mark item `[x]` with `✅ YYYY-MM-DD HH:MM:SS`
+  2. Update feature in `requirements.md` to ✅ Implemented
+  3. Add to `changelog.md` with timestamp
+- **All roadmap items MUST trace to requirements.md**
+- Items marked 🔄 are currently in progress
+- Items marked ⏳ are not yet started
+- Items marked ✅ are completed with timestamp
+
+*Last Updated: {{TIMESTAMP}}*

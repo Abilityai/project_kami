@@ -1,0 +1,34 @@
+# {{PROJECT_NAME}} Changelog
+
+## Recent Changes
+
+### {{CURRENT_DATE}}
+- 🎉 **Project Initialized**
+  - Set up development environment
+  - Created initial project structure
+  - Configured AI agent integration
+  - Established documentation framework
+
+### Changelog Maintenance Rules
+- **Update after EVERY task completion** with timestamp `YYYY-MM-DD HH:MM:SS`
+- Maintain ~500 lines through progressive condensation:
+  - Recent entries (5-10): Full details with context
+  - Middle entries: Condensed to 2-3 key bullets
+  - Oldest entries: Single-line summaries
+- Preserve all timestamps and phase markers
+- Group related changes under feature headings
+- Use emojis for visual scanning:
+  - 🎉 Major milestones
+  - ✨ New features  
+  - 🔧 Bug fixes
+  - 🔄 Refactoring
+  - 📝 Documentation
+  - 🔒 Security updates
+  - 🚀 Performance improvements
+  - 🔗 Integration updates
+
+---
+
+## Archived Changes
+
+*Older changes will be condensed here as the changelog grows*

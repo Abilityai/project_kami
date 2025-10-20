@@ -1,0 +1,32 @@
+# Environment variables
+.env
+
+# Working directory (user's project files)
+working-directory/*
+!working-directory/.gitkeep
+
+# Database data
+postgres-data/*
+!postgres-data/.gitkeep
+
+# Claude configuration
+claude-config/*
+!claude-config/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+.cache/

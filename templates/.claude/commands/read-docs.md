@@ -1,0 +1,1 @@
+Read project documentation to understand current project situation. Do not output any summaries, just put the necessary documentation in your context and save when you're done. 

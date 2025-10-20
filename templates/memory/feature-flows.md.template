@@ -1,0 +1,51 @@
+# Feature Flow Documentation Index
+
+This file maps features to their detailed flow documentation in the `feature-flows/` directory.
+
+## How to Use This Index
+
+1. Find the feature you're working on below
+2. Click the link to access the detailed flow documentation
+3. The flow document traces the complete path from UI → API → Database → Background Jobs
+
+## Feature Index
+
+### Authentication & Authorization
+- [ ] User Login Flow - `feature-flows/user-login.md`
+- [ ] User Registration - `feature-flows/user-registration.md`
+- [ ] Password Reset - `feature-flows/password-reset.md`
+- [ ] Session Management - `feature-flows/session-management.md`
+
+### Core Features
+*Add your project-specific features here as they are documented*
+
+### Example Entry Format:
+```markdown
+- [x] Feature Name - `feature-flows/feature-name.md`
+  - Status: Documented ✅
+  - Last Updated: 2024-01-19
+  - Components: Frontend (React), API (FastAPI), Database (PostgreSQL)
+  - External Dependencies: Auth0, SendGrid
+```
+
+## Creating New Flow Documentation
+
+1. Use the feature flow analyzer: `ai-agent analyze-flow [feature-name]`
+2. Review the generated documentation in `feature-flows/[feature-name].md`
+3. Update this index with the new entry
+
+## Flow Documentation Standards
+
+Each flow document should include:
+1. **Overview** - What the feature does
+2. **User Journey** - Step-by-step user interaction
+3. **Technical Flow** - Detailed component interaction
+4. **API Endpoints** - All endpoints involved
+5. **Database Operations** - Tables and queries
+6. **External Services** - Third-party integrations
+7. **Error Handling** - How errors are managed
+8. **Security Considerations** - Auth, validation, permissions
+
+---
+
+*Last Updated: {{TIMESTAMP}}*

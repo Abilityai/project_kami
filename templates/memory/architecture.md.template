@@ -1,0 +1,124 @@
+# {{PROJECT_NAME}} Architecture
+
+**Note:** This document reflects the CURRENT system state, not future plans. Update only when implementing changes. Maximum ~1000 lines.
+
+## System Overview
+
+{{SYSTEM_OVERVIEW}}
+
+## Technology Stack
+
+### Frontend
+- Framework: {{FRONTEND_FRAMEWORK}}
+- State Management: {{STATE_MANAGEMENT}}
+- Styling: {{STYLING_SOLUTION}}
+- Build Tool: {{BUILD_TOOL}}
+
+### Backend
+- Language: {{BACKEND_LANGUAGE}}
+- Framework: {{BACKEND_FRAMEWORK}}
+- Database: {{DATABASE}}
+- Cache: {{CACHE_SOLUTION}}
+
+### Infrastructure
+- Hosting: {{HOSTING_PLATFORM}}
+- CI/CD: {{CI_CD_PIPELINE}}
+- Monitoring: {{MONITORING_TOOLS}}
+
+## Architecture Diagram
+
+```
+[Frontend] <---> [API Gateway] <---> [Backend Services]
+                                          |
+                                          v
+                                    [Database]
+```
+
+## Component Details
+
+### Frontend Architecture
+{{FRONTEND_ARCHITECTURE_DETAILS}}
+
+### Backend Architecture
+{{BACKEND_ARCHITECTURE_DETAILS}}
+
+### Database Schema
+{{DATABASE_SCHEMA_OVERVIEW}}
+
+## API Endpoints
+
+### Authentication
+- `POST /auth/login` - User login
+- `POST /auth/logout` - User logout
+- `POST /auth/refresh` - Refresh token
+
+### [Resource Name]
+- `GET /api/resource` - List resources
+- `GET /api/resource/:id` - Get single resource
+- `POST /api/resource` - Create resource
+- `PUT /api/resource/:id` - Update resource
+- `DELETE /api/resource/:id` - Delete resource
+
+## Security Architecture
+
+### Authentication
+{{AUTH_MECHANISM}}
+
+### Authorization
+{{AUTHZ_MECHANISM}}
+
+### Data Protection
+- Encryption at rest: {{ENCRYPTION_AT_REST}}
+- Encryption in transit: {{ENCRYPTION_IN_TRANSIT}}
+- Sensitive data handling: {{SENSITIVE_DATA_HANDLING}}
+
+## External Integrations
+
+1. **{{INTEGRATION_NAME}}**
+   - Purpose: {{INTEGRATION_PURPOSE}}
+   - Integration Type: {{INTEGRATION_TYPE}}
+   - Authentication: {{INTEGRATION_AUTH}}
+
+## Development Environment
+
+### Local Setup
+1. Clone repository
+2. Install dependencies
+3. Configure environment variables
+4. Run database migrations
+5. Start development servers
+
+### Environment Variables
+```env
+# Database
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME={{DB_NAME}}
+DB_USER={{DB_USER}}
+DB_PASSWORD={{DB_PASSWORD}}
+
+# Application
+PORT={{APP_PORT}}
+NODE_ENV=development
+
+# External Services
+API_KEY_SERVICE_1={{API_KEY_PLACEHOLDER}}
+```
+
+## Performance Considerations
+
+- Caching strategy: {{CACHING_STRATEGY}}
+- Database indexing: {{DB_INDEXING_STRATEGY}}
+- API rate limiting: {{RATE_LIMITING}}
+- Asset optimization: {{ASSET_OPTIMIZATION}}
+
+## Monitoring and Logging
+
+- Application logs: {{LOG_AGGREGATION}}
+- Error tracking: {{ERROR_TRACKING}}
+- Performance monitoring: {{PERF_MONITORING}}
+- Uptime monitoring: {{UPTIME_MONITORING}}
+
+---
+
+*Last Updated: {{TIMESTAMP}}*

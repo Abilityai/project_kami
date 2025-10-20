@@ -1,0 +1,1 @@
+I want you to validate that the database schema that we currently have in the database matches exactly with the ORM on the backend. Go one-by-one, do not make changes unless you see that there is a mismatch. 

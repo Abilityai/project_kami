@@ -1,0 +1,145 @@
+# 📜 AI Agent Project Constitution: {{PROJECT_NAME}}
+
+## 🚀 **START OF EVERY NEW SESSION - READ THESE:**
+
+1. **This file** (`claude.md`) - Core principles and guidelines
+2. **`memory/architecture.md`** - System architecture and technical details
+3. **`memory/requirements.md`** - Business/functional requirements (single source of truth)
+4. **`memory/roadmap.md`** - Prioritized features and tasks (work topmost incomplete items)
+5. **`memory/changelog.md`** - Recent changes and history (~500 lines, progressive condensation)
+6. **`memory/feature-flows.md`** - Index of feature documentation (maps features to flow docs)
+
+---
+
+### **1. Project Overview**
+
+{{PROJECT_DESCRIPTION}}
+
+**Initialization Note:** For new projects, always define requirements first using one of the approaches in `/CLAUDE_NEW_PROJECT_INIT.md`, then run `/init-project-memory` to generate all documentation based on those requirements.
+
+Key documentation locations:
+* **`memory/`** - All project documentation and AI agent memory
+* **`memory/requirements.md`** - Single source of truth for requirements
+* **`memory/architecture.md`** - Current system state and design decisions (max ~1000 lines)
+* **`memory/roadmap.md`** - Work items prioritized
+* **`memory/changelog.md`** - Change history with timestamps (~500 lines, progressive condensation)
+* **`memory/feature-flows/`** - Detailed feature documentation (end-to-end vertical slices)
+* **`memory/project_index.json`** - Machine-readable project state tracker
+
+---
+
+### **2. Technology Stack**
+
+{{TECHNOLOGY_STACK}}
+
+---
+
+### **3. Rules of Engagement**
+
+* **Principle of Minimal Necessary Changes:** When making any changes to code or documentation, apply these constraints:
+  - **Change only what's necessary** - Don't refactor, reorganize, or "improve" code that isn't directly related to the task
+  - **Information density** - Every change should add essential information; remove verbosity and redundancy
+  - **Concise by default** - Prefer brief, clear expressions over lengthy explanations
+  - **Surgical precision** - Target the specific lines/sections that need modification; leave everything else untouched
+  - **No cosmetic changes** - Don't reformat, rename, or restructure unless explicitly requested or required by the task
+  - **No unsolicited documentation** - Don't create summary documents, guides, or reference files unless explicitly requested by the user
+  - Preserve existing patterns unless change is required for functionality
+  - This principle applies equally to code files, configuration files, documentation, and all other project artifacts
+
+* **Mandatory Documentation Updates:**
+  - **Changelog:** Update `memory/changelog.md` after EVERY change with timestamp `YYYY-MM-DD HH:MM:SS`. Maintain ~500 lines: recent entries (5-10) fully detailed, older entries condensed to 2-3 bullets, oldest as single-line summaries. Preserve timestamps and phase markers.
+  - **Architecture:** Update `memory/architecture.md` when changing: database schema, API endpoints, auth mechanisms, external integrations, tech stack, dev environment, or major features. Update only changed sections, keep accurate and concise, mark incomplete features, update timestamp, maintain <1000 lines. Document reflects current system, not future plans.
+  - **Requirements:** Update `memory/requirements.md` when adding/modifying features - this is the single source of truth for functionality
+  - **Feature Flows:** Use `memory/feature-flows.md` index and create detailed flow documents in `memory/feature-flows/[feature].md` for end-to-end vertical slices
+
+* **Requirements-Driven Development:** Workflow for new features:
+  1. Update `memory/requirements.md` FIRST (single source of truth)
+  2. Cascade changes to `memory/roadmap.md`
+  3. Then implement the feature
+  - All features must trace to requirements.md
+  - Never add features to roadmap without requirements update
+  - No feature creep - stick to defined scope
+
+* **Follow the Roadmap:**
+  - Work on topmost incomplete items in `memory/roadmap.md`
+  - On completion: 
+    1. Mark item `[x]` with `✅ YYYY-MM-DD HH:MM:SS`
+    2. Update feature in `memory/requirements.md` to ✅ Implemented
+    3. Add to `memory/changelog.md` with timestamp
+  - Update related documentation when completing roadmap items
+  - All roadmap items must trace to requirements
+
+* **Use Feature Flows:** When working on a feature:
+  - Check `memory/feature-flows.md` for corresponding flow document
+  - If exists, read `memory/feature-flows/[feature].md` to understand complete vertical slice
+  - Document end-to-end traces: frontend → API → database → background jobs
+  - Create flow documents for complex features to ensure full context understanding
+
+* **Security First:**
+  - Never expose API keys, credentials, or secrets
+  - Use environment variables for all secrets
+  - Validate all file paths (prevent directory traversal)
+  - Implement approval flows for destructive operations
+  - Audit all shell command executions
+  - Follow principle of least privilege
+  - Redact sensitive data from logs and error messages
+
+* **Testing Strategy:**
+  - Write tests alongside implementation when appropriate
+  - Provide testing instructions with mock data for integrations
+  - Test error handling paths
+  - Consider edge cases and security implications
+
+* **Project State:** Update `memory/project_index.json` after completing features to maintain machine-readable state of implementation progress
+
+---
+
+### **4. Project Structure**
+
+```
+{{PROJECT_STRUCTURE}}
+```
+
+---
+
+### **5. Development Workflow**
+
+{{DEVELOPMENT_WORKFLOW}}
+
+---
+
+### **6. Database Configuration**
+
+{{DATABASE_CONFIG}}
+
+---
+
+### **7. External Integrations**
+
+{{EXTERNAL_INTEGRATIONS}}
+
+---
+
+### **8. Common Commands**
+
+{{COMMON_COMMANDS}}
+
+---
+
+### **9. Testing Strategy**
+
+* Write tests for critical functionality
+* Test coverage targets defined per project type
+* Mock external dependencies appropriately
+* Include integration tests for complex flows
+* Provide clear testing instructions
+
+---
+
+### **10. Deployment**
+
+* Follow project-specific deployment procedures
+* Document environment variables required
+* Include deployment checklists when applicable
+* Note production vs development differences
+* Keep deployment docs updated with infrastructure changes

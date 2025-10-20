@@ -1,0 +1,57 @@
+{
+  "project": {
+    "name": "{{PROJECT_NAME}}",
+    "version": "0.1.0",
+    "description": "{{PROJECT_DESCRIPTION}}",
+    "initialized": "{{TIMESTAMP}}",
+    "last_updated": "{{TIMESTAMP}}"
+  },
+  "technology_stack": {
+    "frontend": {
+      "framework": "{{FRONTEND_FRAMEWORK}}",
+      "version": "{{FRONTEND_VERSION}}",
+      "dependencies": []
+    },
+    "backend": {
+      "language": "{{BACKEND_LANGUAGE}}",
+      "framework": "{{BACKEND_FRAMEWORK}}",
+      "version": "{{BACKEND_VERSION}}",
+      "dependencies": []
+    },
+    "database": {
+      "type": "{{DATABASE_TYPE}}",
+      "version": "{{DATABASE_VERSION}}"
+    }
+  },
+  "features": {
+    "implemented": [],
+    "in_progress": [],
+    "planned": []
+  },
+  "api_endpoints": {
+    "total": 0,
+    "by_category": {}
+  },
+  "database_schema": {
+    "tables": 0,
+    "migrations": []
+  },
+  "testing": {
+    "unit_tests": 0,
+    "integration_tests": 0,
+    "e2e_tests": 0,
+    "coverage": "0%"
+  },
+  "external_integrations": [],
+  "deployment": {
+    "environment": "development",
+    "hosting": "{{HOSTING_PLATFORM}}",
+    "ci_cd": "{{CI_CD_PLATFORM}}"
+  },
+  "ai_agent": {
+    "memory_version": "1.0",
+    "last_analysis": "{{TIMESTAMP}}",
+    "indexed_files": 0,
+    "documentation_coverage": "0%"
+  }
+}

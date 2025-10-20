@@ -1,0 +1,1 @@
+Use Postgres MCP in order to get the accurate structure of the tables and update the database-schema.md document to make sure that the current database schema and what we have in this document are aligned. 

@@ -1,0 +1,73 @@
+# {{PROJECT_NAME}} Requirements
+
+**This is the SINGLE SOURCE OF TRUTH for all functionality. Update this BEFORE implementing any feature.**
+
+## Overview
+
+{{PROJECT_OVERVIEW}}
+
+## Functional Requirements
+
+### Core Features
+
+1. **[Feature Name]**
+   - Status: ⏳ Not Started | 🚧 In Progress | ✅ Implemented
+   - Priority: High | Medium | Low
+   - Description: [What this feature does]
+   - Acceptance Criteria:
+     - [ ] Criterion 1
+     - [ ] Criterion 2
+
+### User Stories
+
+#### As a [User Type]
+- I want to [action]
+- So that [benefit]
+- Acceptance Criteria:
+  - [ ] Given [context], when [action], then [result]
+
+## Non-Functional Requirements
+
+### Performance
+- Response time: < X seconds
+- Throughput: X requests/second
+- Data limits: X GB
+
+### Security
+- Authentication method: [OAuth, JWT, etc.]
+- Authorization: [RBAC, ACL, etc.]
+- Data encryption: [at rest, in transit]
+
+### Scalability
+- User capacity: X concurrent users
+- Data growth: X GB/month
+- Geographic distribution: [regions]
+
+## Technical Constraints
+
+- Platform: [web, mobile, desktop]
+- Browser support: [Chrome, Firefox, Safari, Edge]
+- Device support: [responsive, mobile-first]
+- API standards: [REST, GraphQL, gRPC]
+
+## External Dependencies
+
+1. **[Service Name]**
+   - Purpose: [what it's used for]
+   - Integration type: [API, SDK, webhook]
+   - Critical: Yes/No
+
+## Success Metrics
+
+- KPI 1: [metric and target]
+- KPI 2: [metric and target]
+- KPI 3: [metric and target]
+
+## Out of Scope
+
+- [Feature/capability not included in current version]
+- [Another excluded item]
+
+---
+
+*Last Updated: {{TIMESTAMP}}*
